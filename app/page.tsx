@@ -39,10 +39,9 @@ export const metadata: Metadata = {
 }
 
 const stats = [
-  { value: "100+", label: "Variables agroclimáticas" },
-  { value: "74%", label: "Países con crisis climática" },
-  { value: "14%", label: "Alimentos mundiales desde LatAm" },
-  { value: "9.7B", label: "Personas que alimentar en 2050" },
+  { value: "100+", label: "Variables agroclimáticas analizadas" },
+  { value: "29%", label: "Aumento en sequías desde el año 2000" },
+  { value: "21–40%", label: "Pérdidas potenciales en cultivos clave" },
 ]
 
 const problems = [
@@ -230,7 +229,7 @@ export default function Page() {
 
       {/* ── Stats Bar ── */}
       <section className="bg-primary">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-y-8 px-6 py-12 md:grid-cols-4 md:py-14">
+        <div className="mx-auto grid max-w-6xl gap-8 px-6 py-12 md:grid-cols-3 md:py-14">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="font-serif text-3xl text-primary-foreground md:text-4xl">
